@@ -1,0 +1,5 @@
+players_22.csv
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
